@@ -1,0 +1,29 @@
+{
+  "name": "kobo-dashboard",
+  "version": "1.0.0",
+  "description": "Headless screenshot server for Kobo e-ink dashboards",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "login": "node src/manual-login.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/discord9discord9discord9-crypto/kobo-visibility-app-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/discord9discord9discord9-crypto/kobo-visibility-app-/issues"
+  },
+  "homepage": "https://github.com/discord9discord9discord9-crypto/kobo-visibility-app-#readme",
+  "dependencies": {
+    "basic-auth": "^2.0.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "playwright": "^1.57.0",
+    "sharp": "^0.34.5"
+  }
+}
